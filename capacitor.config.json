@@ -2,7 +2,6 @@
   "appId": "com.spicecraft.ordering",
   "appName": "SpiceCraft",
   "webDir": "www",
-  "bundledWebRuntime": false,
   "server": {
     "androidScheme": "https"
   },
